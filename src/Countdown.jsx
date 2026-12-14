@@ -24,14 +24,11 @@ function formatCountdown(remainingSeconds) {
   const minutes = Math.floor((remainingSeconds % 3600) / 60)
   const seconds = remainingSeconds % 60
 
-  return {
-    display: `${hours}h ${minutes}m ${seconds}s`,
-    accessible: `Auction ends in ${hours} hours, ${minutes} minutes, and ${seconds} seconds`,
-  }
+  return `${hours}h ${minutes}m ${seconds}s`
 }
 
 function updateClonedCountdowns(expiryTimestamp, remainingSeconds) {
-  const { display, accessible } = formatCountdown(remainingSeconds)
+  const display = formatCountdown(remainingSeconds)
   const timestampValue = String(expiryTimestamp)
 
   document
@@ -40,7 +37,6 @@ function updateClonedCountdowns(expiryTimestamp, remainingSeconds) {
       if (element.dataset.expiryTimestamp !== timestampValue) return
 
       element.textContent = display
-      element.setAttribute('aria-label', accessible)
     })
 }
 
@@ -71,13 +67,11 @@ function Countdown({ expiryDate }) {
 
   if (expiryTimestamp === null) return null
 
-  const { display, accessible } = formatCountdown(remainingSeconds)
+  const display = formatCountdown(remainingSeconds)
 
   return (
     <div
       className="de_countdown"
-      role="timer"
-      aria-label={accessible}
       data-expiry-timestamp={expiryTimestamp}
     >
       {display}
