@@ -1,0 +1,241 @@
+.hot-collections {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 48px 32px;
+}
+
+.hot-collections__header {
+  margin: 0 auto 32px;
+}
+
+.hot-collections__header h1 {
+  margin: 8px 0;
+}
+
+.hot-collections__eyebrow {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hot-collections__message {
+  padding: 32px 0;
+}
+
+.hot-collections__visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.hot-collections__skeletons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.hot-collection-card--skeleton {
+  box-shadow: none;
+}
+
+.hot-collection-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--border) 25%,
+    var(--social-bg) 50%,
+    var(--border) 75%
+  );
+  background-size: 200% 100%;
+  animation: hot-collection-shimmer 1.4s ease-in-out infinite;
+}
+
+.hot-collection-skeleton__artwork {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.hot-collection-skeleton__avatar {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+
+.hot-collection-card__skeleton-copy {
+  display: grid;
+  flex: 1;
+  gap: 10px;
+}
+
+.hot-collection-skeleton__title,
+.hot-collection-skeleton__subtitle {
+  height: 14px;
+  border-radius: 4px;
+}
+
+.hot-collection-skeleton__title {
+  width: 72%;
+}
+
+.hot-collection-skeleton__subtitle {
+  width: 48%;
+}
+
+@keyframes hot-collection-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+.collection-carousel .owl-stage {
+  display: flex;
+}
+
+.collection-carousel .owl-item {
+  display: flex;
+  height: auto;
+}
+
+.hot-collection-card {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+
+.hot-collection-card__artwork {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.hot-collection-card__details {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 8px 16px 16px;
+}
+
+.hot-collection__author {
+  display: block;
+  position: relative;
+  width: 60px;
+  margin: -30px auto 10px;
+}
+
+.hot-collection-card__avatar {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hot-collection-card__details h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.hot-collection-card__details p {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.collection-carousel .owl-nav {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  margin: 0;
+  pointer-events: none;
+}
+
+.collection-carousel .owl-nav button {
+  position: absolute;
+  top: 0;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  padding: 0 !important;
+  place-items: center;
+  border: 1px solid var(--border) !important;
+  border-radius: 50%;
+  color: var(--text-h) !important;
+  background: var(--bg) !important;
+  box-shadow: var(--shadow);
+  font-size: 24px !important;
+  line-height: 1;
+  transform: translateY(-50%);
+  pointer-events: auto;
+}
+
+.collection-carousel .owl-nav .owl-prev {
+  left: -11px;
+}
+
+.collection-carousel .owl-nav .owl-next {
+  right: -11px;
+}
+
+.collection-carousel .owl-nav button:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+.collection-carousel .owl-nav button.disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.collection-carousel .owl-dots .owl-dot span {
+  background: var(--border);
+}
+
+.collection-carousel .owl-dots .owl-dot.active span,
+.collection-carousel .owl-dots .owl-dot:hover span {
+  background: var(--accent);
+}
+
+@media (min-width: 1199px) {
+  .hot-collections__skeletons {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 899px) {
+  .hot-collections__skeletons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .hot-collections {
+    padding: 32px 18px;
+  }
+
+  .hot-collections__skeletons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hot-collection-skeleton {
+    animation: none;
+  }
+}
