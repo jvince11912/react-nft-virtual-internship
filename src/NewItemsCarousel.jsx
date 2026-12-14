@@ -210,12 +210,14 @@ function NewItemsCarousel() {
                   </div>
                   <article className="nft_collection-card">
                     <Countdown expiryDate={item.expiryDate} />
-                    <img
-                      className="nft-collection-card__artwork"
-                      src={item.nftImage}
-                      alt={`${item.title} NFT`}
-                      loading="lazy"
-                    />
+                    <a href={`/item-details/${item.nftId}`}>
+                      <img
+                        className="nft-collection-card__artwork"
+                        src={item.nftImage}
+                        alt={`${item.title} NFT`}
+                        loading="lazy"
+                      />
+                    </a>
                     <div className="nft-collection-card__details">
                       <div className="nft__item_info">
                         <a href={`/item-details/${item.nftId}`}>

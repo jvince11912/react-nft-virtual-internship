@@ -29,8 +29,8 @@ function HotCollectionsCarousel() {
             margin: 20,
             nav: true,
             navText: [
-              '<span aria-label="Previoussss">‹</span>',
-              '<span aria-label="Nexttt">›</span>',
+              '<span aria-label="Previous">‹</span>',
+              '<span aria-label="Next">›</span>',
             ],
             dots: true,
             responsive: {
@@ -138,20 +138,27 @@ function HotCollectionsCarousel() {
             >
               {collections.map((collection) => (
                 <article className="hot-collection-card" key={collection.id}>
-                  <img
-                    className="hot-collection-card__artwork"
-                    src={collection.nftImage}
-                    alt={`${collection.title} NFT collection`}
-                    loading="lazy"
-                  />
+                  <a href={`/item-details/${collection.nftId}`}>
+                    <img
+                      className="hot-collection-card__artwork"
+                      src={collection.nftImage}
+                      alt={`${collection.title} NFT collection`}
+                      loading="lazy"
+                    />
+                  </a>
                   <div className="hot-collection-card__details">
                     <div className="hot-collection__author">
-                      <img
-                        className="hot-collection-card__avatar"
-                        src={collection.authorImage}
-                        alt=""
-                        loading="lazy"
-                      />
+                      <a
+                        href={`/author/${collection.authorId}`}
+                        aria-label="View author profile"
+                      >
+                        <img
+                          className="hot-collection-card__avatar"
+                          src={collection.authorImage}
+                          alt=""
+                          loading="lazy"
+                        />
+                      </a>
                     </div>
                     <div>
                       <h2>{collection.title}</h2>
