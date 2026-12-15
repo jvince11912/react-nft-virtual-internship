@@ -9,7 +9,10 @@ function getColumnCount() {
   if (window.matchMedia('(max-width: 900px)').matches) {
     return 2
   }
-  return 3
+  if (window.matchMedia('(max-width: 991px)').matches) {
+    return 3
+  }
+  return 4
 }
 
 function TopSellers() {
