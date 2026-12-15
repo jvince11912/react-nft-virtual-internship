@@ -147,9 +147,9 @@
   object-fit: cover;
 }
 
-.hot-collection-card__details h2 {
-  margin: 0;
-  font-size: 18px;
+.hot-collection-card__details h4 {
+  margin-bottom: 0;
+  font-size: 16px;
 }
 
 .hot-collection-card__details p {

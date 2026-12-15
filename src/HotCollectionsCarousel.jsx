@@ -29,8 +29,8 @@ function HotCollectionsCarousel() {
             margin: 20,
             nav: true,
             navText: [
-              '<span aria-label="Previoussss">‹</span>',
-              '<span aria-label="Nexttt">›</span>',
+              '<span aria-label="Previous">‹</span>',
+              '<span aria-label="Next">›</span>',
             ],
             dots: true,
             responsive: {
@@ -154,7 +154,7 @@ function HotCollectionsCarousel() {
                       />
                     </div>
                     <div>
-                      <h2>{collection.title}</h2>
+                      <h4>{collection.title}</h4>
                       <p>ERC-{collection.code}</p>
                     </div>
                   </div>
