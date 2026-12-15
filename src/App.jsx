@@ -1,6 +1,7 @@
 import Header from './Header.jsx'
 import HotCollectionsCarousel from './HotCollectionsCarousel.jsx'
 import NewItemsCarousel from './NewItemsCarousel.jsx'
+import TopSellers from './TopSellers.jsx'
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Header />
       <HotCollectionsCarousel />
       <NewItemsCarousel />
+      <TopSellers />
     </>
   )
 }

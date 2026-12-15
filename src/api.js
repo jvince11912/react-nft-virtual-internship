@@ -14,4 +14,11 @@ export const newItemsApi = axios.create({
   },
 })
 
+export const topSellersApi = axios.create({
+  baseURL: 'https://us-central1-nft-cloud-functions.cloudfunctions.net/topSellers',
+  headers: {
+    'Content-Type': 'application/json',
+  },
+})
+
 export default api

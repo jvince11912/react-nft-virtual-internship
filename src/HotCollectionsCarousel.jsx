@@ -161,7 +161,7 @@ function HotCollectionsCarousel() {
                       </a>
                     </div>
                     <div>
-                      <h2>{collection.title}</h2>
+                      <h4>{collection.title}</h4>
                       <p>ERC-{collection.code}</p>
                     </div>
                   </div>
