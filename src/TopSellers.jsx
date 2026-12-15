@@ -132,6 +132,7 @@ function TopSellers() {
                   <a
                     className="top-sellers__name"
                     href={`/author/${seller.authorId}`}
+                    title={seller.authorName}
                   >
                     {seller.authorName}
                   </a>
