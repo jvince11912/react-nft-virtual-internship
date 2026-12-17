@@ -6,7 +6,7 @@ function Header() {
       <div className="site-header__inner">
         <a
           className="site-header__brand"
-          href="#section-collections"
+          href="/"
           aria-label="Hot Collections home"
         >
           <svg
@@ -63,8 +63,8 @@ function Header() {
         </div>
 
         <nav className="site-header__nav" aria-label="Main navigation">
-          <a href="#section-collections">Home</a>
-          <a href="#section-items">Explore</a>
+          <a href="/">Home</a>
+          <a href="/explore">Explore</a>
           <a href="#">Connect</a>
         </nav>
       </div>

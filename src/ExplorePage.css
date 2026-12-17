@@ -1,0 +1,114 @@
+#loadmore {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn-main, a.btn-line, a.btn-main, a.btn-main:active, a.btn-main:focus, 
+a.btn-main:visited,
+input[type=button].btn-main {
+    border: none;
+    border-radius: 6px;
+    -moz-border-radius: 6px;
+    -webkit-border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    outline: 0;
+    padding: 8px 40px;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgb(131, 100, 226);
+}
+
+.no-top {
+    padding-top: 0!important;
+}
+
+.no-bottom {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+section {
+    padding: 90px 0;
+    position: relative;
+}
+
+.explore-page__hero {
+  display: flex;
+  min-height: 240px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 48px 32px;
+  text-align: center;
+  color: #fff;
+  background:
+    linear-gradient(rgb(40 16 77 / 35%), rgb(40 16 77 / 55%)),
+    url('../static/media/subheader.bd3b04df2c5c85b26398.jpg') center / cover
+      no-repeat;
+}
+
+.explore-page__hero .center-y {
+  width: 100%;
+}
+
+.explore-page__hero .col-md-12 {
+  display: flex;
+  justify-content: center;
+}
+
+.explore-page__hero h1 {
+  margin: 0 0 10px;
+  color: inherit;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.1;
+  text-align: center;
+}
+
+#filter-items {
+  background-color: #fff;
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  color: #606266;
+  height: 40px;
+  line-height: 40px;
+  margin-bottom: 24px;
+  max-width: 200px;
+  outline: none;
+  padding: 0 16px;
+  width: 100%;
+}
+
+.explore-page__items .explore-page__skeletons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.explore-page__skeletons .nft__item {
+  margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+  .explore-page__items .explore-page__skeletons {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .explore-page__items .explore-page__skeletons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .explore-page__hero {
+    min-height: 200px;
+    padding: 32px 18px;
+  }
+
+  .explore-page__items .explore-page__skeletons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
