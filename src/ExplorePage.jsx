@@ -3,7 +3,7 @@ import Header from './Header.jsx'
 import { exploreItemsApi } from './api.js'
 import NFTItemsCarousel from './NFTItemsCarousel.jsx'
 import './ExplorePage.css'
- 
+import './NewItemsCarousel.css'
 
 const INITIAL_ITEM_COUNT = 8
 const LOAD_MORE_COUNT = 4
