@@ -3,7 +3,7 @@ import Header from './Header.jsx'
 import { exploreItemsApi } from './api.js'
 import NFTItemsCarousel from './NFTItemsCarousel.jsx'
 import './ExplorePage.css'
-import './NewItemsCarousel.css'
+ 
 
 const INITIAL_ITEM_COUNT = 8
 const LOAD_MORE_COUNT = 4
@@ -26,14 +26,14 @@ function ExplorePage() {
       .then(({ data }) => {
         const exploreItems = Array.isArray(data) ? data : data?.value
         if (!Array.isArray(exploreItems)) {
-          throw new Error('Explore response did not contain an item list.')
+          throw new Error('Explore response did not contain an item lisst.')
         }
         setItems(exploreItems)
         setLoading(false)
       })
       .catch((requestError) => {
         if (!controller.signal.aborted) {
-          setError(requestError.message || 'Explore items could not be loaded.')
+          setError(requestError.message || 'Explore items cannnot not be loaded.')
           setLoading(false)
         }
       })
@@ -162,8 +162,7 @@ function ExplorePage() {
                 </div>
                 </section>
           </div>
-        </div>
-       
+        </div> 
     </>
   )
 }
