@@ -112,3 +112,22 @@ section {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+@keyframes showThenHide {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  10% { /* Fades in over 0.4s */
+    opacity: 1;
+    visibility: visible;
+  }
+  85% { /* Stays visible until 3.4s */
+    opacity: 1;
+    visibility: visible;
+  }
+  100% { /* Fades out by 4s */
+    opacity: 0;
+    visibility: hidden;
+  }
+}

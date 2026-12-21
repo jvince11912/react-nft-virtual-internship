@@ -57,10 +57,24 @@
     outline-color 0.2s ease;
 }
 
+
+
 .author_list_pp a:hover .nft-collection-card__avatar,
 .author_list_pp a:focus-visible .nft-collection-card__avatar {
   outline-color: var(--accent);
   transform: scale(0.9);
+}
+
+.author_list_pp i {
+    -webkit-border-radius: 100%;
+    bottom: 0;
+    color: #fff;
+    font-size: 10px;
+    padding: 3px;
+    position: absolute;
+    right: 0;
+    z-index: 2;
+    background-color: rgb(131, 100, 226);
 }
 
 .nft-collection-card__details {

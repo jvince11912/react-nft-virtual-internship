@@ -93,6 +93,7 @@
   flex: 0 0 36px;
 }
 
+
 @keyframes new-items-shimmer {
   from {
     background-position: 100% 0;

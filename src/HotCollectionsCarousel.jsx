@@ -158,6 +158,7 @@ function HotCollectionsCarousel() {
                           alt=""
                           loading="lazy"
                         />
+                        <i class="fa fa-check"></i>
                       </a>
                     </div>
                     <div>

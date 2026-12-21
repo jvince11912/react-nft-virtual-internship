@@ -126,6 +126,7 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
           <div className="author_list_pp">
             <a
               href={`/author/${item.authorId}`}
+              aria-label={`View ${item.authorName || 'author'}'s profile`}
               data-bs-toggle="tooltip"
               data-bs-placement="top"
               title=""
@@ -136,6 +137,7 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
                 alt=""
                 loading="lazy"
               />
+              <i className="fa fa-check" aria-hidden="true"></i>
             </a>
           </div>
           <article className="nft_collection-card">
@@ -149,7 +151,7 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
                 src={item.nftImage}
                 alt={`${item.title} NFT`}
                 loading="lazy"
-              />
+              />             
             </a>
             <div className="nft-collection-card__details">
               <div className="nft__item_info">

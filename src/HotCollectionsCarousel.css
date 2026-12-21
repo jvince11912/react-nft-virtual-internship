@@ -160,6 +160,19 @@
     transition: transform 0.2s ease;
 }
 
+
+.hot-collection__author i {
+    -moz-border-radius: 100%;
+    -webkit-border-radius: 100%;
+    bottom: 4px;
+    color: #fff;
+    font-size: 10px;
+    padding: 3px;
+    position: absolute;
+    right: 5px;
+    background-color: rgb(131, 100, 226);
+}
+
 .hot-collection-card__details h4 {
   margin-bottom: 0;
   font-size: 16px;
