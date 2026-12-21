@@ -1,6 +1,9 @@
+import { useState } from 'react'
 import './Header.css'
 
 function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+
   return (
     <header className="site-header">
       <div className="site-header__inner">

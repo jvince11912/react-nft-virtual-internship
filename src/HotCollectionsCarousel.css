@@ -65,6 +65,7 @@
   width: 44px;
   height: 44px;
   margin: 0 auto;
+  outline: 5px solid #fff;
   border-radius: 50%;
 }
 
@@ -171,6 +172,31 @@
     position: absolute;
     right: 5px;
     background-color: rgb(131, 100, 226);
+.hot-collection__author > a {
+  display: block;
+}
+
+.hot-collection__author > a:focus-visible {
+  border-radius: 50%;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.hot-collection-card__avatar {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  border: 5px solid #fff;
+  transition: transform 0.2s ease;
+}
+
+.hot-collection-card:hover .hot-collection-card__avatar,
+.hot-collection-card:focus-within .hot-collection-card__avatar {
+  transform: scale(1.12);
 }
 
 .hot-collection-card__details h4 {
@@ -263,5 +289,13 @@
 @media (prefers-reduced-motion: reduce) {
   .hot-collection-skeleton {
     animation: none;
+  }
+
+  .hot-collection-card__avatar {
+    transition: none;
+  }
+
+  .hot-collection-card__artwork {
+    transition: none;
   }
 }

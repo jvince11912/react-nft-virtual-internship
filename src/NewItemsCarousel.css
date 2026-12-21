@@ -131,4 +131,9 @@
   .new-items__skeleton {
     animation: none;
   }
+
+  .nft-collection-card__artwork,
+  .nft-collection-card__avatar {
+    transition: none;
+  }
 }

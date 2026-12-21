@@ -7,6 +7,7 @@
 }
 
 .site-header__inner {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 32px;
@@ -89,6 +90,48 @@
   outline-offset: 2px;
 }
 
+.site-header__menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.site-header__menu-icon,
+.site-header__menu-icon::before,
+.site-header__menu-icon::after {
+  position: absolute;
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.site-header__menu-icon {
+  position: relative;
+  margin: 0 auto;
+}
+
+.site-header__menu-icon::before,
+.site-header__menu-icon::after {
+  left: 0;
+  content: '';
+}
+
+.site-header__menu-icon::before {
+  top: -6px;
+}
+
+.site-header__menu-icon::after {
+  top: 6px;
+}
+
 .site-header__nav {
   display: flex;
   align-items: center;
@@ -111,7 +154,8 @@
   text-underline-offset: 6px;
 }
 
-.site-header a:focus-visible {
+.site-header a:focus-visible,
+.site-header__menu-toggle:focus-visible {
   border-radius: 4px;
   outline: 2px solid var(--accent);
   outline-offset: 4px;
@@ -120,6 +164,39 @@
 #section-collections,
 #section-items {
   scroll-margin-top: 100px;
+}
+
+@media (max-width: 990px) {
+  .site-header__menu-toggle {
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .site-header__nav {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    z-index: 1;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    min-width: 200px;
+    margin-left: 0;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg);
+    box-shadow: var(--shadow);
+  }
+
+  .site-header__nav.is-open {
+    display: flex;
+  }
+
+  .site-header__nav a {
+    padding: 10px 12px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -151,12 +228,18 @@
 
   .site-header__search {
     grid-column: 1 / -1;
+    grid-row: 2;
     max-width: none;
     min-width: 0;
   }
 
+  .site-header__menu-toggle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
   .site-header__nav {
-    gap: 14px;
+    right: 16px;
   }
 }
 
