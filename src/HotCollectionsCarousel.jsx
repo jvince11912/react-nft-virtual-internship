@@ -138,7 +138,7 @@ function HotCollectionsCarousel() {
             >
               {collections.map((collection) => (
                 <article className="hot-collection-card" key={collection.id}>
-                  <a href={`/item-details/${collection.nftId}`}>
+                   <a href={`/item-details/${collection.nftId}`}>
                     <img
                       className="hot-collection-card__artwork"
                       src={collection.nftImage}
@@ -148,7 +148,7 @@ function HotCollectionsCarousel() {
                   </a>
                   <div className="hot-collection-card__details">
                     <div className="hot-collection__author">
-                      <a
+                        <a
                         href={`/author/${collection.authorId}`}
                         aria-label="View author profile"
                       >
@@ -158,6 +158,7 @@ function HotCollectionsCarousel() {
                           alt=""
                           loading="lazy"
                         />
+                        <i class="fa fa-check"></i>
                       </a>
                     </div>
                     <div>

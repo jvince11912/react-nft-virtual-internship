@@ -116,18 +116,21 @@ function TopSellers() {
                 key={seller.id ?? seller.authorId}
               >
                 <span className="top-sellers__rank">{index + 1}.</span>
-                <a
-                  className="top-sellers__image-link"
-                  href={`/author/${seller.authorId}`}
-                  aria-label={`View ${seller.authorName}'s profile`}
-                >
-                  <img
-                    className="top-sellers__image"
-                    src={seller.authorImage}
-                    alt=""
-                    loading="lazy"
-                  />
-                </a>
+                <div className="top-sellers__list__image-wrapper">
+                    <a
+                      className="top-sellers__image-link"
+                      href={`/author/${seller.authorId}`}
+                      aria-label={`View ${seller.authorName}'s profile`}
+                    >
+                      <img
+                        className="top-sellers__image"
+                        src={seller.authorImage}
+                        alt=""
+                        loading="lazy"
+                      />
+                      <i class="fa fa-check"></i>
+                    </a>
+                </div>
                 <div className="top-sellers__details">
                   <a
                     className="top-sellers__name"

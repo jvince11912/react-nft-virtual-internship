@@ -1,0 +1,212 @@
+.collection-carousel .owl-stage-outer {
+  padding-left: 1px;
+}
+
+.nft-items-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding-bottom: 3%;
+}
+
+.nft-items-grid .nft__item {
+  margin-bottom: 0;
+}
+
+.nft_collection-card {
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  text-align: left;
+}
+
+.nft-collection-card__artwork-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.nft-collection-card__artwork {
+  display: block;
+  width: 110%;
+  max-width: fit-content;
+  margin-top: 32px;
+  margin-left: -4%;
+  aspect-ratio: auto;
+  object-fit: scale-down;
+  height: auto !important;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.nft-collection-card__artwork-link:hover .nft-collection-card__artwork,
+.nft-collection-card__artwork-link:focus-visible
+  .nft-collection-card__artwork {
+  transform: scale(1.08);
+}
+
+.nft-collection-card__avatar {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  outline: 5px solid transparent;
+  transition:
+    transform 0.2s ease,
+    outline-color 0.2s ease;
+}
+
+
+
+.author_list_pp a:hover .nft-collection-card__avatar,
+.author_list_pp a:focus-visible .nft-collection-card__avatar {
+  outline-color: var(--accent);
+  transform: scale(0.9);
+}
+
+.author_list_pp i {
+    -webkit-border-radius: 100%;
+    bottom: 0;
+    color: #fff;
+    font-size: 10px;
+    padding: 3px;
+    position: absolute;
+    right: 0;
+    z-index: 2;
+    background-color: rgb(131, 100, 226);
+}
+
+.nft-collection-card__details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 16px;
+}
+
+.nft__item {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 25px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  background: #fff;
+}
+
+.author_list_pp {
+  display: inline-block;
+  position: absolute;
+  z-index: 10;
+  width: 50px;
+  height: auto;
+}
+
+.nft__item .author_list_pp {
+  top: 20px;
+  left: 20px;
+}
+
+.collection-carousel .de_countdown {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  padding: 1px 10px;
+  border-radius: 30px;
+  background: #fff;
+  color: #0d0c22;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  white-space: nowrap;
+  border: 2px solid rgb(131, 100, 226);
+}
+
+.nft__item_info {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.collection-carousel .nft-collection-card__details {
+  flex: 1;
+}
+
+.nft__item_info a {
+  display: block;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nft__item h4 {
+  overflow: hidden;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nft__item_price {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nft__item_like {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+  color: #ddd;
+  font-size: 14px;
+}
+
+.nft__item_like:hover i {
+    color: #ec7498;
+}
+
+.collection-carousel .nft__item > article {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.fadeInUp {
+    animation-name: fadeInUp;
+}
+
+.btn-main:hover, a.btn-main:hover {
+    box-shadow: 2px 2px 20px 0 rgba(var(--secondary-color-rgb), .5); 
+    transition: 0.3s;
+}
+
+@media (max-width: 991px) {
+  .nft-items-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .nft-items-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .nft-items-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nft-collection-card__avatar,
+  .nft-collection-card__artwork {
+    transition: none;
+  }
+}

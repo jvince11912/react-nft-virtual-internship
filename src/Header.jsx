@@ -9,7 +9,7 @@ function Header() {
       <div className="site-header__inner">
         <a
           className="site-header__brand"
-          href="#section-collections"
+          href="/"
           aria-label="Hot Collections home"
         >
           <svg
@@ -65,25 +65,10 @@ function Header() {
           />
         </div>
 
-        <button
-          className="site-header__menu-toggle"
-          type="button"
-          aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={isMenuOpen}
-          aria-controls="site-header-nav"
-          onClick={() => setIsMenuOpen((open) => !open)}
-        >
-          <span className="site-header__menu-icon" aria-hidden="true" />
-        </button>
-
-        <nav
-          className={`site-header__nav${isMenuOpen ? ' is-open' : ''}`}
-          id="site-header-nav"
-          aria-label="Main navigation"
-        >
-          <a href="#section-collections" onClick={() => setIsMenuOpen(false)}>Home</a>
-          <a href="#section-items" onClick={() => setIsMenuOpen(false)}>Explore</a>
-          <a href="#" onClick={() => setIsMenuOpen(false)}>Connect</a>
+        <nav className="site-header__nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/explore">Explore</a>
+          <a href="#">Connect</a>
         </nav>
       </div>
     </header>
