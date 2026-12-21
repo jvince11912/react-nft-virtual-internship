@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { Link } from 'react-router-dom'
 import $ from 'jquery'
 import Countdown from './Countdown.jsx'
 import './NFTItemsCarousel.css'
@@ -124,8 +125,8 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
       {items.map((item) => (
         <div className="nft__item" key={item.id}>
           <div className="author_list_pp">
-            <a
-              href={`/author/${item.authorId}`}
+            <Link
+              to={`/author/${item.authorId}`}
               aria-label={`View ${item.authorName || 'author'}'s profile`}
               data-bs-toggle="tooltip"
               data-bs-placement="top"
@@ -138,13 +139,13 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
                 loading="lazy"
               />
               <i className="fa fa-check" aria-hidden="true"></i>
-            </a>
+            </Link>
           </div>
           <article className="nft_collection-card">
             <Countdown expiryDate={item.expiryDate} />
-            <a
+            <Link
               className="nft-collection-card__artwork-link"
-              href={`/item-details/${item.nftId}`}
+              to={`/item-details/${item.nftId}`}
             >
               <img
                 className="nft-collection-card__artwork"
@@ -152,12 +153,12 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
                 alt={`${item.title} NFT`}
                 loading="lazy"
               />             
-            </a>
+            </Link>
             <div className="nft-collection-card__details">
               <div className="nft__item_info">
-                <a href={`/item-details/${item.nftId}`}>
+                <Link to={`/item-details/${item.nftId}`}>
                   <h4>{item.title}</h4>
-                </a>
+                </Link>
                 <div className="nft__item_price">{item.price} ETH</div>
               </div>
               <div className="nft__item_like">

@@ -172,6 +172,8 @@
     position: absolute;
     right: 5px;
     background-color: rgb(131, 100, 226);
+}
+
 .hot-collection__author > a {
   display: block;
 }

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { topSellersApi } from './api.js'
 import './TopSellers.css'
 
@@ -117,9 +118,9 @@ function TopSellers() {
               >
                 <span className="top-sellers__rank">{index + 1}.</span>
                 <div className="top-sellers__list__image-wrapper">
-                    <a
+                    <Link
                       className="top-sellers__image-link"
-                      href={`/author/${seller.authorId}`}
+                      to={`/author/${seller.authorId}`}
                       aria-label={`View ${seller.authorName}'s profile`}
                     >
                       <img
@@ -128,17 +129,17 @@ function TopSellers() {
                         alt=""
                         loading="lazy"
                       />
-                      <i class="fa fa-check"></i>
-                    </a>
+                      <i className="fa fa-check"></i>
+                    </Link>
                 </div>
                 <div className="top-sellers__details">
-                  <a
+                  <Link
                     className="top-sellers__name"
-                    href={`/author/${seller.authorId}`}
+                    to={`/author/${seller.authorId}`}
                     title={seller.authorName}
                   >
                     {seller.authorName}
-                  </a>
+                  </Link>
                   <p className="top-sellers__price">{seller.price} ETH</p>
                 </div>
               </li>
