@@ -84,7 +84,7 @@ function TopSellers() {
                 gridTemplateRows: `repeat(${Math.ceil(6 / columnCount)}, minmax(0, auto))`,
               }}
             >
-              {Array.from({ length: 6 }, (_, index) => (
+              {Array.from({ length: 8 }, (_, index) => (
                 <li
                   className="top-sellers__item top-sellers__item--skeleton"
                   key={index}

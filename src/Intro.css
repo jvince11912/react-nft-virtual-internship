@@ -1,0 +1,88 @@
+.intro-section {
+  position: relative;
+  padding: 48px 0;
+  background: #fff;
+}
+
+.intro-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.intro-feature {
+  min-width: 0;
+  min-height: 215px;
+  padding: 26px 28px 24px;
+  border-radius: 6px;
+  background: rgba(131, 100, 226, 0.1);
+  text-align: left;
+}
+
+.intro-feature__icon {
+  display: inline-grid;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 14px;
+  place-items: center;
+  border-radius: 5px;
+  background: rgb(131, 100, 226);
+  color: #fff;
+  line-height: 1;
+}
+
+.intro-feature__icon i {
+  font-size: 14px;
+}
+
+.intro-feature h4 {
+  margin: 0 0 7px; 
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.intro-feature p {
+  max-width: 280px;
+  margin: 0;
+  color: #727272;
+  font-size: 12px;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.intro-feature:hover, .intro-feature > h4:hover, .intro-feature > p:hover {
+  background-color: #0a3963;
+  color: #fff;
+}
+
+.wm.icon_wallet {
+    background: none;
+    color: rgba(var(--secondary-color-rgb), .5);
+    font-size: 240px;
+    height: auto;
+    position: absolute;
+    right: 0;
+    top: 30%;
+    width: auto;
+}
+
+@media (max-width: 991px) {
+  .intro-section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .intro-section {
+    padding: 36px 0;
+  }
+
+  .intro-section__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .intro-feature {
+    min-height: 0;
+  }
+}

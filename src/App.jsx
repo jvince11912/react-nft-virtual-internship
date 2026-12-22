@@ -1,4 +1,10 @@
-import { createBrowserRouter, Link, RouterProvider, useParams } from 'react-router-dom'
+import {
+  createBrowserRouter,
+  Link,
+  Outlet,
+  RouterProvider,
+  useParams,
+} from 'react-router-dom'
 import Header from './Header.jsx'
 import HotCollectionsCarousel from './HotCollectionsCarousel.jsx'
 import NewItemsCarousel from './NewItemsCarousel.jsx'
@@ -6,14 +12,21 @@ import TopSellers from './TopSellers.jsx'
 import ExplorePage from './ExplorePage.jsx'
 import AuthorPage from './AuthorPage.jsx'
 import ItemDetailsPage from './ItemDetailsPage.jsx'
+import Hero from './Hero.jsx'
+import Category from './Category.jsx'
+import Footer from './Footer.jsx'
+import Intro from './Intro.jsx'
 
 function HomePage() {
   return (
     <>
       <Header />
+      <Hero />
+      <Intro />
       <HotCollectionsCarousel />
       <NewItemsCarousel />
-      <TopSellers />
+      <TopSellers /> 
+      <Category />
     </>
   )
 }
@@ -26,6 +39,15 @@ function AuthorRoute() {
 function ItemDetailsRoute() {
   const { nftId } = useParams()
   return <ItemDetailsPage nftId={nftId} />
+}
+
+function SiteLayout() {
+  return (
+    <>
+      <Outlet />
+      <Footer />
+    </>
+  )
 }
 
 function NotFoundPage() {
@@ -46,23 +68,29 @@ function NotFoundPage() {
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <HomePage />,
-  },
-  {
-    path: '/explore',
-    element: <ExplorePage />,
-  },
-  {
-    path: '/author/:authorId',
-    element: <AuthorRoute />,
-  },
-  {
-    path: '/item-details/:nftId',
-    element: <ItemDetailsRoute />,
-  },
-  {
-    path: '*',
-    element: <NotFoundPage />,
+    element: <SiteLayout />,
+    children: [
+      {
+        index: true,
+        element: <HomePage />,
+      },
+      {
+        path: 'explore',
+        element: <ExplorePage />,
+      },
+      {
+        path: 'author/:authorId',
+        element: <AuthorRoute />,
+      },
+      {
+        path: 'item-details/:nftId',
+        element: <ItemDetailsRoute />,
+      },
+      {
+        path: '*',
+        element: <NotFoundPage />,
+      },
+    ],
   },
 ])
 
