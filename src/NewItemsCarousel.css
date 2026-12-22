@@ -12,6 +12,8 @@
   padding: 32px 0;
 }
 
+/* Skeleton styles */
+
 .new-items__skeletons {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

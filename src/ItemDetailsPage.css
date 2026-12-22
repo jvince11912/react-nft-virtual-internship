@@ -1,0 +1,343 @@
+.item-details-page {
+  flex: 1;
+  padding: 48px 0 64px;
+}
+
+.item-details-page__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  text-align: left;
+}
+
+.item-details-page__image-wrap {
+  min-width: 0;
+}
+
+.item-details-page__image {
+  display: block;
+  width: 100%;
+  max-height: 640px;
+  border-radius: 2px;
+  object-fit: contain;
+  object-position: top center;
+}
+
+.item-details-page__info {
+  min-width: 0;
+  padding: 5px 0;
+}
+
+.item-details-page__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.item-details-page__title h2 {
+  margin: 0;
+  color: #0d0c22;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.item-details-page__title > span {
+  color: #6b6375;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.item_info_counts {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.item_info_count {
+  display: inline-flex;
+  min-width: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 5px 9px;
+  border-radius: 3px;
+  background-color: #f2f2f2;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.item_info_count i {
+  color: #8e8e94;
+  font-size: 12px;
+}
+
+.item-details-page__description {
+  margin: 0 0 18px;
+  color: #727272;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.item-details-page__person {
+  margin-bottom: 12px;
+}
+
+.item-details-page__person h6,
+.item-details-page__price-heading {
+  margin: 0 0 8px;
+  color: #0d0c22;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.item-details-page__person-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #0d0c22;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.item-details-page__person-link:hover {
+  color: rgb(131, 100, 226);
+}
+
+.item-details-page__person-avatar {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+}
+
+.item-details-page__person-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.item-details-page__person-avatar i {
+  position: absolute;
+  right: -2px;
+  bottom: -1px;
+  display: grid;
+  width: 16px;
+  height: 16px;
+  place-items: center;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background-color: rgb(131, 100, 226);
+  color: #fff;
+  font-size: 8px;
+}
+
+.spacer-40 {
+  clear: both;
+  display: block;
+  width: 100%;
+  height: 40px;
+}
+
+.item-details-page__price-heading {
+  margin-bottom: 8px;
+}
+
+.nft-item-price {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 30px;
+}
+
+.nft-item-price img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.nft-item-price span {
+  padding-right: 10px;
+  color: #0d0c22;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.item-details-page__message,
+.item-details-page__not-found {
+  padding: 48px 0 64px;
+  text-align: center;
+}
+
+.item-details-page__not-found h1 {
+  margin: 0 0 12px;
+  color: #0d0c22;
+  font-size: 32px;
+}
+
+.item-details-page__not-found p {
+  margin-bottom: 20px;
+}
+
+.item-details-page__not-found a {
+  color: rgb(131, 100, 226);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .item-details-page {
+    padding: 32px 0 48px;
+  }
+
+  .item-details-page__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .item-details-page__image {
+    max-height: 520px;
+  }
+}
+
+/* Skeleton styles */
+
+.item-details-page__visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.item-details-page__skeleton {
+  display: block;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--border) 25%,
+    var(--social-bg) 50%,
+    var(--border) 75%
+  );
+  background-size: 200% 100%;
+  animation: item-details-shimmer 1.4s ease-in-out infinite;
+}
+
+.item-details-page__skeleton-artwork {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 2px;
+}
+
+.item-details-page__skeleton-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.item-details-page__skeleton-heading {
+  width: min(230px, 55%);
+  height: 30px;
+}
+
+.item-details-page__skeleton-tag {
+  width: 54px;
+  height: 19px;
+}
+
+.item-details-page__skeleton-counts {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.item-details-page__skeleton-count {
+  width: 52px;
+  height: 25px;
+}
+
+.item-details-page__skeleton-description {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.item-details-page__skeleton-description span {
+  height: 12px;
+}
+
+.item-details-page__skeleton-description span:last-child {
+  width: 72%;
+}
+
+.item-details-page__skeleton-person {
+  margin-bottom: 12px;
+}
+
+.item-details-page__skeleton-label {
+  width: 44px;
+  height: 13px;
+  margin-bottom: 8px;
+}
+
+.item-details-page__skeleton-person-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-details-page__skeleton-avatar {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+}
+
+.item-details-page__skeleton-name {
+  width: 100px;
+  height: 14px;
+}
+
+.item-details-page__skeleton-price {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.item-details-page__skeleton-ethereum {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.item-details-page__skeleton-amount {
+  width: 72px;
+  height: 28px;
+}
+
+@keyframes item-details-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .item-details-page__skeleton {
+    animation: none;
+  }
+}

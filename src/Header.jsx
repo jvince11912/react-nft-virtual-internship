@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import './Header.css'
 
 function Header() {
@@ -7,9 +8,9 @@ function Header() {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <a
+        <Link
           className="site-header__brand"
-          href="/"
+          to="/"
           aria-label="Hot Collections home"
         >
           <svg
@@ -47,7 +48,7 @@ function Header() {
             />
           </svg>
           <span>JV Hot Collections</span>
-        </a>
+        </Link>
 
         <div className="site-header__search" role="search">
           <svg
@@ -66,9 +67,9 @@ function Header() {
         </div>
 
         <nav className="site-header__nav" aria-label="Main navigation">
-          <a href="/">Home</a>
-          <a href="/explore">Explore</a>
-          <a href="#">Connect</a>
+          <Link to="/">Home</Link>
+          <Link to="/explore">Explore</Link>
+          <Link to="#">Connect</Link>
         </nav>
       </div>
     </header>

@@ -36,4 +36,11 @@ export const authorsApi = axios.create({
   },
 })
 
+export const detailsApi = axios.create({
+  baseURL: 'https://us-central1-nft-cloud-functions.cloudfunctions.net/itemDetails',
+  headers: {
+    'Content-Type': 'application/json',
+  },
+})
+
 export default api

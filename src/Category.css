@@ -1,0 +1,53 @@
+.no-top {
+    padding-top: 0!important;
+}
+#section-category {
+    padding: 90px 0;
+    position: relative;
+}
+
+.icon-box {
+    border: 1px solid #ddd;
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+}
+
+a.icon-box {    
+    text-decoration: none;
+}
+
+a.icon-box:hover {    
+    transition: background-color 0.2s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgb(0 99 235 / 30%);
+    transition: .3s; 
+}
+
+.icon-box span {
+   color: #606060;
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4em;
+    margin-top: 5px;
+}
+
+.icon-box.style-2 {
+    background-image: none;
+    background-position-x: 0%;
+    background-position-y: 0%;
+    background-size: auto;
+    background-repeat: repeat;
+    background-attachment: scroll;
+    background-origin: padding-box;
+    background-clip: border-box;
+    background-color: rgba(131, 100, 226, 0.1);
+    border: 1px solid rgba(var(--secondary-color-rgb), .1);
+   
+}
+
+.rounded {
+    border-radius: .25rem!important;
+}
+

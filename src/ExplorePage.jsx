@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import Header from './Header.jsx'
 import { exploreItemsApi } from './api.js'
 import NFTItemsCarousel from './NFTItemsCarousel.jsx'
@@ -135,10 +136,10 @@ function ExplorePage() {
                             {hasMoreItems && (
                               <div className="row">
                                 <div className="col-md-12 text-center">
-                                  <a
+                                  <Link
                                     id="loadmore"
                                     className="btn-main wow fadeInUp lead"
-                                    href="/explore"
+                                    to="/explore"
                                     style={{ visibility: 'visible' }}
                                     onClick={(event) => {
                                       event.preventDefault()
@@ -151,7 +152,7 @@ function ExplorePage() {
                                     }}
                                   >
                                     Load more
-                                  </a>
+                                  </Link>
                                 </div>
                               </div>
                             )}

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import $ from 'jquery'
 import api from './api.js'
 import './HotCollectionsCarousel.css'
@@ -138,18 +139,18 @@ function HotCollectionsCarousel() {
             >
               {collections.map((collection) => (
                 <article className="hot-collection-card" key={collection.id}>
-                   <a href={`/item-details/${collection.nftId}`}>
+                   <Link to={`/item-details/${collection.nftId}`}>
                     <img
                       className="hot-collection-card__artwork"
                       src={collection.nftImage}
                       alt={`${collection.title} NFT collection`}
                       loading="lazy"
                     />
-                  </a>
+                  </Link>
                   <div className="hot-collection-card__details">
                     <div className="hot-collection__author">
-                        <a
-                        href={`/author/${collection.authorId}`}
+                        <Link
+                        to={`/author/${collection.authorId}`}
                         aria-label="View author profile"
                       >
                         <img
@@ -158,8 +159,8 @@ function HotCollectionsCarousel() {
                           alt=""
                           loading="lazy"
                         />
-                        <i class="fa fa-check"></i>
-                      </a>
+                        <i className="fa fa-check"></i>
+                      </Link>
                     </div>
                     <div>
                       <h4>{collection.title}</h4>
