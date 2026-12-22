@@ -34,7 +34,7 @@ export default function Category() {
                     
                    <div data-aos="flip-left" style={{"visibility": "visible", "animationDelay": "20.5s"}}
                          className="col-md-2 col-sm-4 col-6 mb-sm-30 ">                        
-                        <a className="icon-box style-2 rounded" href="/explore"><i className="fa fa-vcard"></i><span>Trading Cards</span></a>
+                        <a className="icon-box style-2 rounded" href="/explore"><i className="fa fa-address-card"></i><span>Trading Cards</span></a>
                     </div>
                    <div data-aos="flip-right" style={{"visibility": "visible", "animationDelay": "20.5s"}}
                          className="col-md-2 col-sm-4 col-6 mb-sm-30 ">                        
