@@ -51,8 +51,9 @@
   text-align: left;
 }
 
-.intro-feature:hover, .intro-feature > h4:hover, .intro-feature > p:hover {
+.intro-feature:hover , .intro-feature >p:hover {
   background-color: #0a3963;
+  transition: color 0.5s ease-in-out;
   color: #fff;
 }
 

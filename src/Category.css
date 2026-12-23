@@ -1,36 +1,59 @@
 .no-top {
     padding-top: 0!important;
 }
+
 #section-category {
-    padding: 90px 0;
+    padding: clamp(48px, 7vw, 90px) 0;
     position: relative;
+}
+
+.category__grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(12px, 1.8vw, 20px);
+    margin-top: 32px;
+}
+
+.category__item {
+    min-width: 0;
 }
 
 .icon-box {
     border: 1px solid #ddd;
     display: block;
-    padding: 20px 0;
+    padding: 20px 12px;
     text-align: center;
 }
 
-a.icon-box {    
+a.icon-box {
     text-decoration: none;
 }
 
-a.icon-box:hover {    
+.category__card {
+    border-radius: 12px;
     transition: background-color 0.2s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category__card:hover,
+.category__card:focus-visible {
     transform: translateY(-4px);
-    box-shadow: 0 10px 20px rgb(0 99 235 / 30%);
-    transition: .3s; 
+    box-shadow: 0 10px 20px rgb(0 99 235 / 20%);
+    background-color: rgba(131, 100, 226, 0.18);
 }
 
 .icon-box span {
-   color: #606060;
+    color: #606060;
     display: block;
-    font-size: 14px;
+    font-size: clamp(12px, 1.1vw, 15px);
     font-weight: 700;
     line-height: 1.4em;
-    margin-top: 5px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.icon-box i {
+    color: rgb(131, 100, 226);
+    font-size: clamp(22px, 2.4vw, 32px);
 }
 
 .icon-box.style-2 {
@@ -44,10 +67,34 @@ a.icon-box:hover {
     background-clip: border-box;
     background-color: rgba(131, 100, 226, 0.1);
     border: 1px solid rgba(var(--secondary-color-rgb), .1);
-   
 }
 
 .rounded {
     border-radius: .25rem!important;
+}
+
+@media (max-width: 991px) {
+    .category__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .category__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .icon-box {
+        min-height: 104px;
+        padding: 16px 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a.icon-box {
+        transition: none;
+    }
 }
 

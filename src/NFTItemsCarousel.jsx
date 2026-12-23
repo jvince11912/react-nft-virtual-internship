@@ -62,59 +62,6 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
     }
   }, [items, layout, onError])
 
-  useEffect(() => {
-    if (layout === 'grid') return
-
-    const carouselElement = carouselRef.current
-    if (!carouselElement) return
-
-    const updateCardHeights = () => {
-      const cards = Array.from(carouselElement.querySelectorAll('.nft__item'))
-      if (!cards.length) return
-
-      cards.forEach((card) => {
-        card.style.height = 'auto'
-      })
-
-      const cardHeight =
-        Math.max(...cards.map((card) => card.getBoundingClientRect().height)) *
-        1.15
-
-      cards.forEach((card) => {
-        card.style.height = `${cardHeight}px`
-      })
-    }
-
-    const resizeObserver = new ResizeObserver(updateCardHeights)
-    const observeCards = (element) => {
-      if (!(element instanceof Element)) return
-
-      if (element.matches('.nft__item')) {
-        resizeObserver.observe(element)
-      }
-
-      element.querySelectorAll('.nft__item').forEach((card) => {
-        resizeObserver.observe(card)
-      })
-    }
-
-    observeCards(carouselElement)
-    updateCardHeights()
-
-    const mutationObserver = new MutationObserver((records) => {
-      records.forEach(({ addedNodes }) => {
-        addedNodes.forEach(observeCards)
-      })
-      updateCardHeights()
-    })
-    mutationObserver.observe(carouselElement, { childList: true, subtree: true })
-
-    return () => {
-      resizeObserver.disconnect()
-      mutationObserver.disconnect()
-    }
-  }, [items, layout])
-
   const carouselClassName =
     layout === 'grid'
       ? 'nft-items-grid collection-carousel'
@@ -156,8 +103,11 @@ function NFTItemsCarousel({ items, onError, layout = 'carousel' }) {
             </Link>
             <div className="nft-collection-card__details">
               <div className="nft__item_info">
-                <Link to={`/item-details/${item.nftId}`}>
-                  <h4>{item.title}</h4>
+                <Link
+                  to={`/item-details/${item.nftId}`}
+                  title={item.title}
+                >
+                  <h4 title={item.title}>{item.title}</h4>
                 </Link>
                 <div className="nft__item_price">{item.price} ETH</div>
               </div>
