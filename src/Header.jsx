@@ -66,10 +66,25 @@ function Header() {
           />
         </div>
 
-        <nav className="site-header__nav" aria-label="Main navigation">
-          <Link to="/">Home</Link>
-          <Link to="/explore">Explore</Link>
-          <Link to="#">Connect</Link>
+        <button
+          className="site-header__menu-toggle"
+          type="button"
+          aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={isMenuOpen}
+          aria-controls="site-header-navigation"
+          onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
+        >
+          <span className="site-header__menu-icon" aria-hidden="true" />
+        </button>
+
+        <nav
+          className={`site-header__nav${isMenuOpen ? ' is-open' : ''}`}
+          id="site-header-navigation"
+          aria-label="Main navigation"
+        >
+          <Link to="/" onClick={() => setIsMenuOpen(false)}>Home</Link>
+          <Link to="/explore" onClick={() => setIsMenuOpen(false)}>Explore</Link>
+          <Link to="#" onClick={() => setIsMenuOpen(false)}>Connect</Link>
         </nav>
       </div>
     </header>
