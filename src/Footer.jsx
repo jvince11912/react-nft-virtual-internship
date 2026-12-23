@@ -56,7 +56,7 @@ function Footer() {
                 New ideas and digital creations are waiting to be discovered.
               </p>
               <Link className="footer-light__button" to="/explore">
-                Browse collections
+                Browse
               </Link>
             </section>
           </div>
