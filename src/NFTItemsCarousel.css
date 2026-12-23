@@ -22,19 +22,19 @@
 
 .nft-collection-card__artwork-link {
   display: block;
+  aspect-ratio: 1;
   overflow: hidden;
   border-radius: 8px;
 }
 
 .nft-collection-card__artwork {
   display: block;
-  width: 110%;
-  max-width: fit-content;
-  margin-top: 32px;
-  margin-left: -4%;
-  aspect-ratio: auto;
-  object-fit: scale-down;
-  height: auto !important;
+  width: 100%;
+  max-width: 100%;
+  height: 100% !important;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
   border-radius: 8px;
   transition: transform 0.25s ease;
 }
@@ -139,8 +139,15 @@
 
 .nft__item_info a {
   display: block;
+  color: inherit;
   font-weight: 700;
   text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nft__item_info a:hover,
+.nft__item_info a:focus-visible {
+  color: var(--accent, rgb(131, 100, 226));
 }
 
 .nft__item h4 {
@@ -150,6 +157,13 @@
   font-weight: 800;
   text-overflow: ellipsis;
   white-space: nowrap;
+  transition: transform 0.2s ease;
+}
+
+.nft__item_info a:hover h4,
+.nft__item_info a:focus-visible h4 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .nft__item_price {
@@ -206,7 +220,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .nft-collection-card__avatar,
-  .nft-collection-card__artwork {
+  .nft-collection-card__artwork,
+  .nft__item_info a,
+  .nft__item h4 {
     transition: none;
   }
 }
